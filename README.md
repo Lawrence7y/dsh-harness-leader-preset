@@ -1,3 +1,7 @@
+> **🗄 已归档（2026-12）/ Archived**
+> 作为 [dsh-harness-pilot](https://github.com/Lawrence7y/dsh-harness-pilot) 的配套编排预设，随主项目一并归档。
+> _Companion orchestration preset for `dsh-harness-pilot`; archived together with the main project._
+
 # @dsh-external/dsh-harness-leader-preset
 
 一个 DSH **Agent preset**（不是插件、不是 skill 包）：把本机 DSH 会话变成「外部 harness 统筹官」——
